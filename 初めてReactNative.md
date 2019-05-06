@@ -8,12 +8,18 @@ brew install yarn
 ## ReactNativeCliのインストール
 ```
 npm install -g react-native-cli
-
 ```
 
 ## 新規プロジェクト作成
 ```
 react-native init react_native_tutorial_1
 ```
+
+## 初めてのビルド
+```
+react-native run-ios
+```
+
+
 
 
