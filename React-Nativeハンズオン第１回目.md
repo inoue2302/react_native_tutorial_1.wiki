@@ -7,6 +7,6 @@ React同様、React NativeもJavaScriptと、JSXと呼ばれるXMLライクな�
 ## 事前準備
 * 対象をMacOSとさせて頂きます。(highsierra推奨)
 * Xcodeを事前インストール(9.4以上)
-* Homebrewを事前インストール
+* Homebrewを事前インストール(Command Line Toolsを事前にインストール)
 
 
