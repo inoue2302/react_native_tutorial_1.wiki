@@ -22,4 +22,3 @@ react-native run-ios
 ![FirstBuild](https://github.com/inoue2302/react_native_tutorial_1/wiki/image/FirstBuild1.png "FirstBuild")
 
 
-
